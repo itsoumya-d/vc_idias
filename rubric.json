@@ -1,0 +1,41 @@
+{
+  "threshold": 80,
+  "max_repair_rounds": 3,
+  "checks": [
+    {
+      "id": "title_format",
+      "name": "Title Formatting",
+      "weight": 20,
+      "is_mechanical": true,
+      "description": "Spec title must be a non-empty string with leading/trailing whitespace stripped and proper title case."
+    },
+    {
+      "id": "market_opportunity",
+      "name": "Market & TAM Analysis",
+      "weight": 25,
+      "is_mechanical": false,
+      "description": "Spec must contain substantive market research and TAM opportunity analysis."
+    },
+    {
+      "id": "tech_feasibility",
+      "name": "Solo Dev & AI Stack Feasibility",
+      "weight": 25,
+      "is_mechanical": false,
+      "description": "Spec must outline concrete tech stack and LLM architecture integration."
+    },
+    {
+      "id": "monetization_structure",
+      "name": "Monetization Plan Completeness",
+      "weight": 15,
+      "is_mechanical": true,
+      "description": "Monetization model must have valid pricing tiers or transaction fees dictionary."
+    },
+    {
+      "id": "required_metadata",
+      "name": "Required Schema Fields & Tags",
+      "weight": 15,
+      "is_mechanical": true,
+      "description": "Spec must have schema version, platform target, and categorization tags list."
+    }
+  ]
+}
