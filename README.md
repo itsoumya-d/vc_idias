@@ -86,6 +86,26 @@ The evaluation framework scores specifications from 0 to 100 based on `rubric.js
 
 ---
 
+## Use it from an agent
+
+Install the package and copy the skill into your agent's skills directory (Claude Code, Codex, or Cursor):
+
+```bash
+git clone https://github.com/itsoumya-d/vc_idias.git && cd vc_idias
+pip install -e .
+mkdir -p .claude/skills && cp -r skills/vc-idias .claude/skills/vc-idias
+```
+
+First prompt to give:
+
+> Use the `vc-idias` skill to validate `tests/fixtures/broken_spec.json`, preview the mechanical repairs with `--dry-run`, ask for my approval before modifying any files, and apply the approved changes.
+
+Measured with `python -m vc_idias verify tests/fixtures/broken_spec.json`:
+- Before: failed (`No module named vc_idias`; required custom inline Python).
+- After: `Score: 50/80 — FAILED` in `0.066s`, repaired to `100/100` with `repair --apply`.
+
+---
+
 ## Running Tests
 
 ```bash
