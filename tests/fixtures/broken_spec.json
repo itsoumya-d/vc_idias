@@ -1,0 +1,12 @@
+{
+  "title": "   Agentic Data Pipeline Engine \n",
+  "market_opportunity": {
+    "tam_estimate": "$2.5B",
+    "analysis": "Enterprise data engineering pipelines require automated quality validation before production ingestion."
+  },
+  "tech_stack": {
+    "frontend": "Next.js 14",
+    "backend": "Python FastAPI",
+    "llm_api": "Claude 3.5 Sonnet & GPT-4o"
+  }
+}
