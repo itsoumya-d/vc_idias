@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-06T03:51:17.962544+00:00",
+  "python_version": "3.15.2",
+  "count_per_category": 250,
+  "total": 750,
+  "passed": 750,
+  "accuracy": 1.0,
+  "elapsed_s": 0.047,
+  "ops_per_s": 15957.66,
+  "categories": {
+    "mechanical_broken": {
+      "count": 250,
+      "passed": 250,
+      "accuracy": 1.0
+    },
+    "non_mechanical_left_alone": {
+      "count": 250,
+      "passed": 250,
+      "accuracy": 1.0
+    },
+    "already_valid": {
+      "count": 250,
+      "passed": 250,
+      "accuracy": 1.0
+    }
+  }
+}
